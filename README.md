@@ -1,12 +1,13 @@
 # A parallel join system with dynamic load work.
 The system is built based on the ADOPT. The main branch is a common version with a web interface, and you can checkout imdb branch to do benchmark of imdb.
 
-## Core Algorithm & System Description
+## Core Algorithm Description & Group Example
 
 PJDL implements a parallel Leapfrog Triejoin with incremental result construction. 
 Due to page limits in the demo paper, we provide the complete pseudo-code and implementation details in a separate document.
 
-👉 **[Click here to read the Detailed Algorithm & System Description](./Algorithm_and_System_Description.md)**
+👉 **[Click here to read the Detailed Algorithm](./Algorithm_and_System_Description.md)**
+👉 **[Click here to read the Group Example](./Group_example.md)**
 
 This document includes:
 - **Core Algorithm Pseudo-code** (Parallel Framework & Incremental LFTJ)
